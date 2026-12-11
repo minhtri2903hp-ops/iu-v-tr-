@@ -14,55 +14,62 @@
             background: linear-gradient(180deg, #e8f8fc 0%, #c7eef8 55%, #a2e0f2 100%);
             font-family: 'Arial', sans-serif;
             flex-direction: column;
-            padding: 20px;
+            padding: 16px;
             box-sizing: border-box;
         }
 
         .container {
             text-align: center;
+            max-width: 520px;
+            width: 100%;
         }
 
         h1 {
-            font-size: 2.5em;
+            font-size: 1.9em;
             color: #d32f2f;
+            margin: 0;
         }
 
         .buttons {
-            margin-top: 20px;
+            margin-top: 16px;
             display: flex;
             justify-content: center;
             align-items: center;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 10px;
         }
 
         .yes-button {
-            font-size: 1.5em;
-            padding: 10px 20px;
+            font-size: 1.15em;
+            padding: 8px 18px;
+            max-width: 85vw;
+            max-height: 45vh;
             background-color: #4caf50;
             color: white;
             border: none;
-            border-radius: 5px;
+            border-radius: 6px;
             cursor: pointer;
             transition: font-size 0.2s ease;
         }
 
         .no-button {
-            font-size: 1.5em;
-            padding: 10px 20px;
+            font-size: 1.15em;
+            padding: 8px 18px;
             background-color: #f44336;
             color: white;
             border: none;
-            border-radius: 5px;
+            border-radius: 6px;
             cursor: pointer;
         }
 
         .gif_container img {
             max-width: 100%;
-            width: 300px;
+            width: 210px;
             height: auto;
-            border-radius: 10px;
-            margin-top: 20px;
+            border-radius: 16px;
+            margin-top: 16px;
+            mix-blend-mode: multiply;
+            box-shadow: 0 8px 20px rgba(43, 140, 190, 0.14);
         }
 
         /* Ẩn màn hình ăn mừng lúc mới mở trang */
